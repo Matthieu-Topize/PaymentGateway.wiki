@@ -1,0 +1,27 @@
+Welcome to the PaymentGateway wiki!
+
+## Making a payment.
+#1 Run the project by clicking on IIS Express
+![image](https://user-images.githubusercontent.com/26946187/61583504-d968d800-ab49-11e9-9030-83d4fa03cde5.png)\
+#2 Download and run postman for windows.\
+#3 Select POST , then enter the link :
+http://localhost:6600/api/payment \
+#4 Input the following parameters\
+![image](https://user-images.githubusercontent.com/26946187/61583530-28af0880-ab4a-11e9-99f8-ed25c0f7bedb.png)
+#5 Click on send and the result will appear in the body part.\
+![image](https://user-images.githubusercontent.com/26946187/61583533-657aff80-ab4a-11e9-90a4-fc8da749b54b.png)
+
+***
+
+## Retrieving a payment.
+#1 Select GET and then enter the link :
+http://localhost:6600/api/payments \
+#2 Select reference as the only parameter 
+![image](https://user-images.githubusercontent.com/26946187/61583626-b17a7400-ab4b-11e9-958f-64c588c83918.png)\
+#3 Click send
+#4 The result of the query will appear in the body part.
+![image](https://user-images.githubusercontent.com/26946187/61583570-1386a980-ab4b-11e9-959d-27834dc91ed4.png)
+
+## Assumptions
+This project uses a local sql db.Instead entity framework could be use since It eliminates the need for most of the data-access code that developers usually need to write.
+
