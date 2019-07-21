@@ -23,5 +23,7 @@ http://localhost:6600/api/payments \
 ![image](https://user-images.githubusercontent.com/26946187/61583570-1386a980-ab4b-11e9-959d-27834dc91ed4.png)
 
 ## Assumptions
-This project uses a local sql db.Instead entity framework could be use since It eliminates the need for most of the data-access code that developers usually need to write.
-
+1.This project uses a local sql db.Instead entity framework could be use since It eliminates the need for most of the data-access code that developers usually need to write.
+2.Instead of mocking the bank part , can use a real bank api but it will be very difficult.
+3.Since only payment gateway had to be implemented , no user interfaces were created , rather the solution runs directly on IIS Express.
+4.Can implement the front side of the project (e.g e-commerce website) and use that to detect flaws in the payment gateway.
