@@ -18,7 +18,7 @@ http://localhost:6600/api/payment \
 http://localhost:6600/api/payments \
 #2 Select reference as the only parameter 
 ![image](https://user-images.githubusercontent.com/26946187/61583626-b17a7400-ab4b-11e9-958f-64c588c83918.png)\
-#3 Click send
+#3 Click send\
 #4 The result of the query will appear in the body part.
 ![image](https://user-images.githubusercontent.com/26946187/61583570-1386a980-ab4b-11e9-959d-27834dc91ed4.png)
 
