@@ -1,5 +1,17 @@
 Welcome to the PaymentGateway wiki!
 
+## Connecting the database.
+#1 Right click on the database project in solution explorer.\
+![image](https://user-images.githubusercontent.com/26946187/61613759-3b712c80-ac73-11e9-8dda-ada9dae235dd.png)\
+#2 Select publish.\
+#3 Click on edit.\
+![image](https://user-images.githubusercontent.com/26946187/61613951-a02c8700-ac73-11e9-8a1f-757059bc6c8e.png)\
+#4 Click Browse > MSSQLLocalDB > OK\
+![image](https://user-images.githubusercontent.com/26946187/61614066-e2ee5f00-ac73-11e9-8f60-941dbabeb9ed.png)\
+#5 Enter PaymentDB as name\
+![image](https://user-images.githubusercontent.com/26946187/61614158-17fab180-ac74-11e9-89a3-7e8cd2066413.png)\
+#6 Click on publish
+
 ## Making a payment.
 #1 Run the project by clicking on IIS Express
 ![image](https://user-images.githubusercontent.com/26946187/61583504-d968d800-ab49-11e9-9030-83d4fa03cde5.png)\
