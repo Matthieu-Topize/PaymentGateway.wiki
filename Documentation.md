@@ -24,7 +24,7 @@ http://localhost:6600/api/payments \
 ![image](https://user-images.githubusercontent.com/26946187/61583533-657aff80-ab4a-11e9-90a4-fc8da749b54b.png)
 #6 A status and a reference will be returned.
 
-**Mocking the bank**
+**Mocking the bank**\
 **Note**: If amount is greater or equal to 500 and cardNumber is equal to "5555555555554444" then a successful request will be returned.Else a bad request will be returned.
 ***
 
