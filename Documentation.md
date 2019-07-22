@@ -22,13 +22,16 @@ http://localhost:6600/api/payments \
 ![image](https://user-images.githubusercontent.com/26946187/61583530-28af0880-ab4a-11e9-99f8-ed25c0f7bedb.png)
 #5 Click on send and the result will appear in the body part.\
 ![image](https://user-images.githubusercontent.com/26946187/61583533-657aff80-ab4a-11e9-90a4-fc8da749b54b.png)
+#6 A status and a reference will be returned.
 
+**Mocking the bank**
+**Note**: If amount is greater or equal to 500 and cardNumber is equal to "5555555555554444" then a successful request will be returned.Else a bad request will be returned.
 ***
 
 ## Retrieving a payment.
 #1 Select GET and then enter the link :
 http://localhost:6600/api/payments \
-#2 Select reference as the only parameter 
+#2 Select reference as the only parameter and input the reference value which was return when making a payment.
 ![image](https://user-images.githubusercontent.com/26946187/61583626-b17a7400-ab4b-11e9-958f-64c588c83918.png)\
 #3 Click send\
 #4 The result of the query will appear in the body part.
