@@ -17,7 +17,7 @@ Welcome to the PaymentGateway wiki!
 ![image](https://user-images.githubusercontent.com/26946187/61583504-d968d800-ab49-11e9-9030-83d4fa03cde5.png)\
 #2 Download and run postman for windows.\
 #3 Select POST , then enter the link :
-http://localhost:6600/api/payment \
+http://localhost:6600/api/payments \
 #4 Input the following parameters\
 ![image](https://user-images.githubusercontent.com/26946187/61583530-28af0880-ab4a-11e9-99f8-ed25c0f7bedb.png)
 #5 Click on send and the result will appear in the body part.\
